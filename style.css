@@ -8,8 +8,6 @@ body {
     align-items: center;
     justify-content: center;
 }
-
-/* Card */
 .card {
     background: rgba(255, 255, 255, 0.15);
     backdrop-filter: blur(15px);
@@ -18,26 +16,19 @@ body {
     color: white;
     box-shadow: 0 8px 32px rgba(0,0,0,0.2);
 }
-
-/* Inputs */
 .form-control {
     border-radius: 12px;
     border: none;
 }
-
-/* Button */
 .btn {
     border-radius: 25px;
     padding: 10px 20px;
     font-weight: bold;
 }
-
 .btn-primary {
     background: linear-gradient(45deg, #00f2fe, #4facfe);
     border: none;
 }
-
-/* Tabs */
 .nav-tabs .nav-link.active {
     background: #00f2fe;
     color: black;
